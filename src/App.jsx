@@ -1,0 +1,25 @@
+
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import './App.css'
+import HookUseState from './playground/HookUseState';
+import HomeHooks from './playground/HomeHooks';
+import HookUseNavigate from './playground/HookUseNavigate';
+
+
+function App() {
+
+  return (
+   <BrowserRouter>
+    <Routes>
+      {/* Vista principal */}
+      <Route path='/' element={<HomeHooks/>}></Route>
+      {/* Rutas para componentes de Hooks */}
+      <Route path='/useState' element={<HookUseState/>}></Route>
+      <Route path='/useNavigate' element={<HookUseNavigate/>}></Route>
+    </Routes>
+  </BrowserRouter>
+    
+  )
+}
+
+export default App
